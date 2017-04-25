@@ -14,3 +14,7 @@ https://smash.gg/tournament/smash-rivalries-by-yahoo-esports/events/melee-single
 
     https://api.smash.gg/slippi/getBySet/SETNUMBER
 ex. https://api.smash.gg/slippi/getBySet/7650196
+
+https://docs.google.com/spreadsheets/d/1JX2w-r2fuvWuNgGb6D3Cs4wHQKLFegZe2jhbBuIhCG8/edit#gid=13
+
+https://docs.google.com/spreadsheets/d/1llt7GZlaw-mNmt0BOGd4-KjeRemwzHy9MZnD04QPKdA/edit?usp=sharing

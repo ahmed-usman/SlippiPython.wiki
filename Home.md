@@ -12,5 +12,5 @@ https://www.reddit.com/r/smashbros/comments/64a7v1/slippi_stats_for_the_people_s
 
 https://smash.gg/tournament/smash-rivalries-by-yahoo-esports/events/melee-singles/brackets/127163/362654
 
-    https://api.smash.gg/slippi/getBySet/
-ex. : https://api.smash.gg/slippi/getBySet/7650196
+    https://api.smash.gg/slippi/getBySet/SETNUMBER
+ex. https://api.smash.gg/slippi/getBySet/7650196
